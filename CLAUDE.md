@@ -1,3 +1,3 @@
 @AGENTS.md
 
-The code word is PAPAYA.
+The code word is FIG.
